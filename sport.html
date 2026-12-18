@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SPORTY</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+    <link rel="stylesheet" href="styleX.css">
+</head>
+
+<body>
+    <nav class="navbar is-dark">
+
+        <div class="navbar-brand">
+            <a class="navbar-item" href="sport.html">SPORTY</a>
+        </div>
+
+        <div class="navbar-menu is-active">
+
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html">Portfolio</a>
+                <a class="navbar-item" href="#panier">Panier</a>
+                <a class="navbar-item" href="#produits">Produits</a>
+                <a class="navbar-item" href="#commande">Commande</a>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <section class="hero is-dark">
+
+        <div class="hero-body has-text-centered">
+
+            <h1 class="title has-text-white">SPORTY</h1>
+
+            <p class="subtitle has-text-white">Votre boutique de vêtements et accessoires sportifs</p>
+
+            <a href="#produits" class="button is-light">Découvrir nos produits</a>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="panier">
+
+        <div class="container">
+
+            <h2 class="title has-text-centered">Mon panier</h2>
+
+            <div class="box">
+                <p>Votre panier est actuellement vide.</p>
+                <p>Choisissez vos produits pour commencer vos achats !</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="produits">
+
+        <div class="container">
+
+            <h2 class="title has-text-centered">Nos produits</h2>
+
+            <div class="columns is-multiline">
+
+                <div class="column is-4">
+                    <div class="produit">
+                        <img class="produit-image" src="survetement.jpg" alt="Survêtement imperméable">
+                        <p class="produit-nom">Survêtement imperméable</p>
+                        <p class="produit-prix">159 DT</p>
+                        <button class="button is-dark">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="column is-4">
+                    <div class="produit">
+                        <img class="produit-image" src="maillot.jpg" alt="Maillot de football">
+                        <p class="produit-nom">Maillot de football</p>
+                        <p class="produit-prix">85 DT</p>
+                        <button class="button is-dark">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="column is-4">
+                    <div class="produit">
+                        <img class="produit-image" src="chaussures.jpg" alt="Chaussures de sport">
+                        <p class="produit-nom">Chaussures de sport</p>
+                        <p class="produit-prix">150 DT</p>
+                        <button class="button is-dark">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="column is-4">
+                    <div class="produit">
+                        <img class="produit-image" src="ballon.jpg" alt="Ballon de football">
+                        <p class="produit-nom">Ballon de football</p>
+                        <p class="produit-prix">60 DT</p>
+                        <button class="button is-dark">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="column is-4">
+                    <div class="produit">
+                        <img class="produit-image" src="tenue.jpg" alt="Tenue de football">
+                        <p class="produit-nom">Tenue de football</p>
+                        <p class="produit-prix">55 DT</p>
+                        <button class="button is-dark">Ajouter au panier</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="commande">
+
+        <div class="container">
+
+            <h2 class="title has-text-centered">Formulaire de commande</h2>
+
+            <form>
+
+                <div class="field">
+                    <label class="label">Nom complet</label>
+                    <div class="control">
+                        <input class="input" type="text" placeholder="Entrez votre nom">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label class="label">Adresse</label>
+                    <div class="control">
+                        <input class="input" type="text" placeholder="Entrez votre adresse">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label class="label">Téléphone</label>
+                    <div class="control">
+                        <input class="input" type="tel" placeholder="Entrez votre téléphone">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label class="label">Produit choisi</label>
+                    <div class="control">
+                        <div class="select is-fullwidth">
+                            <select>
+                                <option>Choisir un produit</option>
+                                <option>Survêtement imperméable</option>
+                                <option>Maillot de football</option>
+                                <option>Chaussures de sport</option>
+                                <option>Ballon de football</option>
+                                <option>Tenue de football</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <div class="control">
+                        <button class="button is-dark" type="submit">Confirmer la commande</button>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer class="footer has-background-dark">
+
+        <div class="content has-text-centered has-text-white">
+            <h3 class="has-text-white">SPORTY</h3>
+            <p>Votre passion, notre priorité !</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
